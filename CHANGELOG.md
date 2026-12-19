@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Dates are npm publish dates. Where the git history does not record what shipped in a release, the entry says so instead of filling the gap.
 
+## [3.0.4] - 2026-12-19
+
+Documentation only, no code change.
+
+### Changed
+
+- **The README previews show 3.0.** The three GIFs were recorded on 1.x, before the `Select` wrapped the app's own field. They are re-recorded on 3.0.3 (the menu growing out of your own field on iOS, the inline wheel, the native list on Android), cropped to the control and served from `screenshots/` in the repo: 2.8 MB in all, down from 18.6 MB.
+
 ## [3.0.3] - 2026-11-05
 
 Android only.

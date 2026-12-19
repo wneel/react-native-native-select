@@ -29,8 +29,8 @@ You draw the field, the OS draws the list: wrap your own field in the `Select`, 
 
 | iOS (Dropdown Mode) | iOS (Dialog/Wheel Mode) | Android |
 |:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/8a65c76b-f0a8-4f89-88d3-49000abe354d" height="300" /> | <img src="https://github.com/user-attachments/assets/71d98f6c-984a-49e8-bc98-abbfb86de535" height="300" /> | <img src="https://github.com/user-attachments/assets/5936637a-e63a-445c-9c9f-3a05940b6f9e" height="300" /> |
-| *Native UIMenu (iOS 14+)* | *Classic UIPickerView* | *Native dropdown list* |
+| <img src="https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/ios-dropdown.gif" height="200" /> | <img src="https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/ios-dialog.gif" height="200" /> | <img src="https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/android.gif" height="200" /> |
+| *Your field, native UIMenu* | *`mode="dialog"`, native wheel* | *Your field, native list* |
 
 ## What it actually renders
 
